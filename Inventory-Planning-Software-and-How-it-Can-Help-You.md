@@ -1,0 +1,2 @@
+What is Inventory Planning?
+[inventory planning software](https://www.avercast.com/products/inventory-planning-software) is a very beneficial tool. It uses the process of determining the best methods of keeping inventory to ensure your levels of the product are accurate. Effective inventory forecasting software has positive results that trickle down throughout your entire supply chain.
